@@ -12,4 +12,5 @@
 | ttt_randomat_lame                 | Enable Event                 | 1      |
 | ttt_randomat_pinball              | Enable Event                 | 1      |
 | randomat_pinball_mul              | Δv in opposite direction     | 100    |
+| ttt_randomat_accuracy             | Enable Event                 | 1      |
 
